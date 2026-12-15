@@ -6,7 +6,7 @@
 
 [Open demo](https://malcom-lake.vercel.app) · [Chat endpoint](src/app/api/chat/route.ts) · [Response mode tests](src/lib/response-modes.test.ts)
 
-[System status](https://malcom-lake.vercel.app/status)
+[Health check implementation](src/app/api/health/route.ts)
 
 <p>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license" /></a>
@@ -152,11 +152,11 @@ __tests__/        # Vitest tests
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) if present in the repository for contribution guidelines.
+For a bug report, include a minimal example, the expected behavior and the observed result. Remove private documents and account details before sharing.
 
 ## Security
 
-See [SECURITY.md](SECURITY.md) if present in the repository for security reporting.
+Report sensitive issues privately to the maintainer. Keep credentials, private files and account information out of public issues.
 
 ## License
 
