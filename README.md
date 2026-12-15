@@ -1,10 +1,12 @@
 <div align="center">
 
-<h1>Malcom</h1>
+<h1>Malcom Â· Research assistant</h1>
 
-**An all-round AI research assistant for streamed conversations, document RAG, web research, and long-form analysis.**
+**Ask a question across uploaded documents and web sources, then follow the citations while the answer streams.**
 
-[Live app](https://malcom-lake.vercel.app) | [System status](https://malcom-lake.vercel.app/status)
+[Open demo](https://malcom-lake.vercel.app) Â· [Chat endpoint](src/app/api/chat/route.ts) Â· [Response mode tests](src/lib/response-modes.test.ts)
+
+[System status](https://malcom-lake.vercel.app/status)
 
 <p>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license" /></a>
@@ -51,16 +53,16 @@
 | | |
 |---|---|
 | ![Malcom workspace](docs/screenshots/03-malcom-workspace.png) | ![Settings general](docs/screenshots/02-settings-general.png) |
-| **Workspace** — saved chats, folders, tags, pinned sessions, and starred answers organized in one place. | **Settings** — account, usage, billing, and privacy controls from a unified panel. |
+| **Workspace** â€” saved chats, folders, tags, pinned sessions, and starred answers organized in one place. | **Settings** â€” account, usage, billing, and privacy controls from a unified panel. |
 | ![Login](docs/screenshots/06-login-workspace.png) | ![Pricing plans](docs/screenshots/07-pricing-plans.png) |
-| **Login** — server-side session handling resumes your workspace where you left off. | **Pricing** — Free, Pro ($9.99/mo), and Enterprise ($29.99/mo) via Stripe Checkout. |
+| **Login** â€” server-side session handling resumes your workspace where you left off. | **Pricing** â€” Free, Pro ($9.99/mo), and Enterprise ($29.99/mo) via Stripe Checkout. |
 
 ## Requirements
 
 - **Node.js 20+** with npm
-- **(Optional) Supabase project** — if not configured, the app falls back to local SQLite for persistence.
-- **(Optional) Stripe account** — required only for paid plans and billing flows; disabled gracefully if not configured.
-- **(Optional) Redis** — caching is optional and not required for local development.
+- **(Optional) Supabase project** â€” if not configured, the app falls back to local SQLite for persistence.
+- **(Optional) Stripe account** â€” required only for paid plans and billing flows; disabled gracefully if not configured.
+- **(Optional) Redis** â€” caching is optional and not required for local development.
 
 ## Quick start
 
@@ -104,19 +106,19 @@ Set environment variables in `.env.local` as required. Core variables shown; see
 
 ```
 +-------------------------------------------------------------------------+
-¦ Malcom (Next.js 16 App Router, React 19, TypeScript)                   ¦
-+-------------------------------------------------------------------------¦
-¦ Renderer (React) --? App Router (server actions/routes) --? AI runtime ¦
+Â¦ Malcom (Next.js 16 App Router, React 19, TypeScript)                   Â¦
++-------------------------------------------------------------------------Â¦
+Â¦ Renderer (React) --? App Router (server actions/routes) --? AI runtime Â¦
 +-------------------------------------------------------------------------+
-                               ¦        ¦                ¦
+                               Â¦        Â¦                Â¦
                                ?        ?                ?
                             Supabase   SQLite (local)   Ollama-compatible
                             (primary)  (fallback)      chat endpoint
-                               ¦        ¦                ¦
+                               Â¦        Â¦                Â¦
                                +--------+----------------+
                                         ?
                                       Stripe (billing, optional)
-                                        ¦
+                                        Â¦
                                         ?
                                      Web research (DuckDuckGo, keyless)
 ```
@@ -160,4 +162,4 @@ See [SECURITY.md](SECURITY.md) if present in the repository for security reporti
 
 [MIT](LICENSE)
 
-© 2025 [0xMudit](https://github.com/0xMudit)
+Â© 2025 [0xMudit](https://github.com/0xMudit)
